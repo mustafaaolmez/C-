@@ -1,4 +1,5 @@
 #include <iostream>
+#include <utility>
 using namespace std;
 
 class Kutu {
@@ -38,7 +39,7 @@ int main() {
     Kutu kutu3 = kutu2; 
 
     cout << "\n4. Taşıma Constructor ile nesne oluşturuluyor:" << endl;
-    Kutu kutu4 = move(kutu2);
+    Kutu kutu4 = std::move(kutu2);
 
     cout << "\nSonuçlar:" << endl;
     cout << "kutu1 uzunluk: " << kutu1.getUzunluk() << endl;

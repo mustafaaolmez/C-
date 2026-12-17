@@ -42,7 +42,7 @@ int main() {
     int n = sizeof(arr) / sizeof(arr[0]);  
 
     
-    cout << "Orjinal array: ";
+    cout << "Orijinal array: ";
     for (int i = 0; i < n; i++) {
         cout << arr[i] << " ";
     }

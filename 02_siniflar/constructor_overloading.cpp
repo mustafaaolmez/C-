@@ -5,15 +5,15 @@ class Time {
 	public:
 		int saat,dakika;
 		Time(int s, int d){
-			saat=s;
-			dakika=d;
+			saat=s+d/60;
+			dakika=d%60;
 		}
 	Time(int d){
 		saat=d/60;
 		dakika=d%60;
 	}
 	void zamani_goster(){
-		cout<<"saat: "<<saat<<"dakika: "<<dakika<<endl;
+		cout<<"saat: "<<saat<<" dakika: "<<dakika<<endl;
 	}
 };
 

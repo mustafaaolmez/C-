@@ -1,22 +1,22 @@
 #include <iostream>
 #define MAX 100 
 
-class stack 
+class Stack 
 {
 private:
     int tepe;
-    int arr[MAX]
+    int arr[MAX];
 public:
-    stack(){
+    Stack(){
         tepe = -1;
     }
     
  void push(int deger){
-    if(top >=MAX - 1){
-        std::cout<<"daha fazla eleman ekleyiniz.\n"
+    if(tepe >= MAX - 1){
+        std::cout<<"Stack dolu, eleman eklenemedi.\n";
     }else {
         arr[++tepe]= deger;
-        std::cout<< deger << "stack eklend.\n";
+        std::cout<< deger << " stack'e eklendi.\n";
     }
  }
 void pop() {
@@ -43,7 +43,7 @@ int peek() {
 int main() {
     Stack mestack;
 
-    mestack.push(06);
+    mestack.push(6);
     mestack.push(71);
     mestack.push(55);
 

@@ -1,3 +1,6 @@
+#include <iostream>
+using namespace std;
+
 class Ornek {
 private:
     int veri;
@@ -10,6 +13,6 @@ public:
 
 int main() {
     Ornek obj1(10); // Geçerli
-    // Ornek obj2 = 20; 
+    // Ornek obj2 = 20;  // Derlenmez: explicit, örtük dönüşümü engeller
     return 0;
 }
